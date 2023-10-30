@@ -1,5 +1,3 @@
-[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
-
 The following is a modified version of instructions posted by [Arjun Sha on Beebom.com](https://beebom.com/install-appimage-programs-on-chromebook/)
 
 Data-Forge Notebook is installed on Chrome OS devices, that support Linux, through an AppImage.

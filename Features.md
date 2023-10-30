@@ -38,4 +38,4 @@ This document lists the features present in version 1.
 
 [Please checkout features comming in the future!](Road-Map)
 
-[You can support Data-Forge Notebook!](give-support)
+[Support DFN](give-support)

@@ -1,4 +1,4 @@
-[Data-Forge Notebook](http://www.data-forge-notebook.com) (DFN) is developed by Ashley Davis.
+[Data-Forge Notebook](http://www.data-forge-notebook.com/) (DFN) is developed by [Ashley Davis](http://www.codecapers.com.au/about).
 
 It is a notebook-style app for data analysis, transformation and visualization in JavaScript for Windows, MacOS and Linux.
 
@@ -6,7 +6,7 @@ Data-Forge Notebook includes Node.js and contains everything you need to start c
 
 When are you coding in Data-Forge Notebook you are simply coding against Node.js. Anything you can do in Node.js you can also do in Data-Forge Notebook. When you have finished developing your code in Data-Forge Notebook you can export it to a Node.js project and deploy it to your production environment.
 
-Have feedback? [Please get in touch](about).
+Have feedback? [Please get in touch](feedback).
 
 ## What are the core principles of DFN?
 

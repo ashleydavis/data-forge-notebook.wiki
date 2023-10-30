@@ -1,5 +1,3 @@
-[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
-
 Data-Forge Notebook is installed on Linux through an AppImage.
 
 After downloading the Data-Forge Notebook installer it should appear in your downloads directory like this:

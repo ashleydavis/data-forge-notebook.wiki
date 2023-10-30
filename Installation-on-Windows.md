@@ -1,5 +1,3 @@
-[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
-
 Data-Forge Notebook is installed on Windows through a self-executing installer.
 
 You can install it on a fresh PC or you can install it over a previous copy of Data-Forge Notebook.

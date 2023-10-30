@@ -1,6 +1,6 @@
 # Getting started with Data-Forge Notebook
 
-Thanks for purchasing [Data-Forge Notebook](http://www.data-forge-notebook.com) (DFN). This document will help guide through the process of getting started with it.
+Thanks for downloading Data-Forge Notebook (DFN). This document will help guide through the process of getting started with it.
 
 You might also want to watch [the short getting started video](https://www.youtube.com/watch?v=nptEvmrThlo).
 
@@ -12,15 +12,11 @@ To understand more about what's included and how it works please see the [Overvi
 
 ## Getting access to DFN
 
-If you don't yet have access to Data-Forge Notebook please visit [the landing page](http://www.data-forge-notebook.com/) to get your copy.
+If you don't yet have access to Data-Forge Notebook please [download an installer from GitHub](https://github.com/data-forge-notebook/data-forge-notebook/releases).
 
 ## Installation
 
-After purchasing DFN you will have been sent a welcome email. This email contains your licence key and download links for DFN on various platforms. 
-
-Please take a copy of your licence key and store it in a safe place.
-
-Click on the appropriate link in the email to download the correct version of DFN for your platform. 
+Click here for more detailed [installation and setup instructions](installation-instructions).
 
 ### Windows
 
@@ -34,15 +30,15 @@ After downloading the dmg file double-click to open the installer window. Then d
 
 After downloading the archive file unpack it to an appropriate folder on your system. You can then browse into this folder and double-click to start the application.
 
-Click here for more detailed [installation and setup instructions](installation-instructions).
-
-## Activate DFN
-
-After installing and then running DFN, the first time around you must enter your licence key. Please copy and paste the licence key that was emailed to you. DFN will take a moment to validate your licence and activate itself.
-
 ## First startup 
 
-After starting DFN the first time you are presented with the default notebook:
+On starting DFN you are presented with the welcome screen:
+
+TODO: Add a grpahic here.
+
+## Create your first notebook
+
+TODO: Updated text and graphic here.
 
 [[images/getting-started/Default notebook - annotated.png]]
 
@@ -100,23 +96,11 @@ Use the button on the toolbar or the hotkey Control/Command+Shift+P to invoke th
 
 The command palette is a useful way to browse and search for commands and discover their hotkeys.
 
-## Exporting your notebook
-
-After you have created a notebook you probably want to export it so that you can use it elsewhere.
-
-Through the *Export* menu you can export your code or render to a format such as a PDF file:
-
-[[images/getting-started/Export menu.png]]
-
 ## Getting more help
 
 Need more help?
 
-Please read the [wiki](https://github.com/data-forge-notebook/wiki/wiki), check out [The Data Wrangler blog](http://the-data-wrangler.com/), and watch [the YouTube channel](https://www.youtube.com/channel/UCOxw0jy384_wFRwspgq7qMQ).
-
-Questions about [Data-Forge](http://data-forge-js.com/) can be asked [at its Gitter channel](https://gitter.im/data-forge). You can log issues about Data-Forge on [its Github page](https://github.com/data-forge/data-forge-ts/issues).
-
-For those who have purchased Data-Forge Notebook please ask for access to the Slack channel. It's a great way to get interactive help and access the knowledge of other DFN users.
+Please read the [wiki](https://github.com/data-forge-notebook/data-forge-notebook/wiki).
 
 In addition there is a wealth of resources and links in the DFN *Help* menu:
 
@@ -124,4 +108,4 @@ In addition there is a wealth of resources and links in the DFN *Help* menu:
 
 Have fun!
 
-[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
+[Support DFN](give-support)
