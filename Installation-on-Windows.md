@@ -1,14 +1,12 @@
 Data-Forge Notebook is installed on Windows through a self-executing installer.
 
-You can install it on a fresh PC or you can install it over a previous copy of Data-Forge Notebook.
-
-*Data-Forge Notebook Free* and *Data-Forge Notebook Pro* can both be installed at the same time.
+You can install it on a fresh PC or you can install it over a previous copy of Data-Forge Notebook v2.
 
 After downloading the Data-Forge Notebook installer it should appear in your downloads directory like this:
 
 ![Installer in downloads directory](images/installation-windows/installer-in-downloads-directory.png)
 
-That screenshot shows version 1.9.0, the version that you download will probably be a later version by the time you are reading this.
+That screenshot shows version 1.9.0, although the version you have downloaded should be version 2 or greater.
 
 Double click the installer to start the install process. 
 

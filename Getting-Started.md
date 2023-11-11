@@ -18,94 +18,58 @@ If you don't yet have access to Data-Forge Notebook please [download an installe
 
 Click here for more detailed [installation and setup instructions](installation-instructions).
 
+### Portable
+
+All platforms have a portable version (`.tar.gz` for Linux and MacOS, `.zip` for Windows). 
+
+The portable version is a zip file that you can unpack to any folder on your system. You can then browse into this folder and double-click to start the application.
+
 ### Windows
 
-The Windows download is a self-installing executable. Once downloaded, double-click on the file to install it. Once it has finished installing the application will automatically start.
+The Windows download is a self-installing executable. Once downloaded, double-click on the file to install it. Once it has finished installing the application will automatically start. Later you can find Data-Forge Notebook in your Start menu.
 
 ### MacOS
 
-After downloading the dmg file double-click to open the installer window. Then drag the icon into your Applications folder. After installation has completed you can find DFN in Finder in your Applications folder. Because the application isn't yet digitally signed you may need to go into your system preferences and give it permission to run.
+After downloading the dmg file double-click to open the installer window. Then drag the icon into your Applications folder. After installation has completed you can find Data-Forge Notebook in Finder in your Applications folder. Because the application isn't yet digitally signed you must go into your system preferences and give it permission to run.
 
 ### Linux
 
-After downloading the archive file unpack it to an appropriate folder on your system. You can then browse into this folder and double-click to start the application.
+Linux doesn't have an installer. PLease use the appropriate portable version for your system.
 
 ## First startup 
 
-On starting DFN you are presented with the welcome screen:
+On starting DFN you are presented with the welcome screen.
 
-TODO: Add a grpahic here.
+## Try out the example notebooks
 
-## Create your first notebook
+From the Welcome screen you can open various example notebooks. Start with the `Intro notebook`. Explore all notebooks from the File menu `Open example notebook` or click the example notebooks button on the toolbar.
 
-TODO: Updated text and graphic here.
+## And/or create your first notebook
 
-[[images/getting-started/Default notebook - annotated.png]]
+Open the File menu and choose `New JavaScript notebook` or click the new notebook button in the toolbar. Write some code, e.g `console.log("Hello world!");`
 
-### Evaluate the notebook's code
+### Evaluate your notebook
 
-First thing for you to try after starting DFN is to run the default notebook. To do that you should click the run button:
+Run your code with `Evaluate notebook` fro the Run menu, clicking the run button in the toolbar or using the hotkey `Ctrl/Cmd+Alt+R`.
 
-[[images/getting-started/Default notebook - click the run button - annotated.png]]
-
-After running the default notebook you'll see output from the code cell displayed in the notebook after the code cell:
-
-[[images/getting-started/Default notebook - output generated - annotated.png]]
-
-### Edit some code
-
-Now try changing the code, for example replace `console.log("Hello data analysis in JavaScript!");` with `console.log("I'm getting the hang of this!");`. 
-
-Now run your updated code and see how the output changes:
-
-[[images/getting-started/Default notebook - change the code - annotated.png]]
-
-### Edit some markdown text
-
-Now let's try editing the markdown cell. Markdown is a text format that is used for editing rich text. Normally markdown is rendered as rich text, but when you click into a markdown cell you can edit the raw text:
-
-[[images/getting-started/Default notebook - edit markdown - annotated.png]]
-
-## Open an example notebook
-
-The next thing for you to do is open an example notebook. You can do that by clicking *Open example notebook* in the *File* menu:
-
-[[images/getting-started/Default notebook - click open example notebook - annotated.png]]
-
-You should now see an *open file dialog box* presenting you with the list of example notebooks:
-
-[[images/getting-started/Default notebook - example notebooks - annotated.png]]
-
-There's many examples included that show interesting data wrangling and visualization techniques. Let's now open *viz.notebook* as it shows you a selection of the ways you can visualize your data:
-
-[[images/getting-started/Viz example notebook - annotated.png]]
+After running the default notebook you'll see output from the code cell displayed in the notebook after the code cell.
 
 ## Accessing commands
 
-Use the *File* menu to create, open and save your notebooks:
+Use the File menu to create, open and save your notebooks.
 
-[[images/getting-started/File menu.png]]
+You can also use the buttons on the toolbar.
 
-You can also use the buttons on the toolbar:
-
-[[images/getting-started/Toolbar.png]]
-
-Use the button on the toolbar or the hotkey Control/Command+Shift+P to invoke the command palette:
-
-[[images/getting-started/Command palette.png]]
+Use the button on the toolbar or the hotkey `Ctrl/Cmd+Shift+P` to open the command palette.
 
 The command palette is a useful way to browse and search for commands and discover their hotkeys.
 
 ## Getting more help
 
-Need more help?
+Need help?
 
 Please read the [wiki](https://github.com/data-forge-notebook/data-forge-notebook/wiki).
 
-In addition there is a wealth of resources and links in the DFN *Help* menu:
-
-[[images/getting-started/Help menu.png]]
+In addition there is a wealth of resources and links in the DFN *Help* menu.
 
 Have fun!
-
-[Support DFN](give-support)

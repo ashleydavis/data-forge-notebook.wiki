@@ -4,7 +4,7 @@ After downloading the Data-Forge Notebook installer it should appear in your dow
 
 ![Installer in downloads directory](images/installation-macos/installer-in-downloads-directory.png)
 
-That screenshot shows version 1.8.1, the version that you download will be a later version by the time you are reading this.
+That screenshot shows version 1.8.1, the version that you download will be version 2 or later.
 
 Double click the installer to start the install process. You should see a window like this:
 
