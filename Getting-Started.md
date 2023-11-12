@@ -42,7 +42,7 @@ On starting DFN you are presented with the welcome screen.
 
 ## Try out the example notebooks
 
-From the Welcome screen you can open various example notebooks. Start with the `Intro notebook`. Explore all notebooks from the File menu `Open example notebook` or click the example notebooks button on the toolbar.
+From the Welcome screen you can open various example notebooks. Start with the `Intro notebook`. Explore all examples from the File menu `Open example notebook` or click the example notebooks button on the toolbar.
 
 ## And/or create your first notebook
 

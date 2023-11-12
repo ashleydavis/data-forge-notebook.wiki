@@ -3,7 +3,7 @@
 * You can use any code that you would normally use in Node.js.
 * [Asynchronous coding](asynchronous-coding) is supported.
 * Prior to evaluation your notebook is concatenated into a single JavaScript file. 
-* TypeScript notebooks are automatically compiled to JavaScript before evaluation.
+* TypeScript notebooks are automatically compiled to JavaScript before evaluation. (v1 only, may be implemented again for v2)
 * JavaScript notebooks are automatically compiled using Babel, this allows you to use all the latest features of JavaScript and the code is compiled to backward compatible JavaScript.
 * NPM modules can be used, they are automatically installed the first time you run the code.
 * NPM modules are installed in the same directory where you saved the notebook and `package.json` in that directory is automatically generated and updated as new modules are installed.
