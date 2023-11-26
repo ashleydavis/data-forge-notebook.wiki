@@ -12,7 +12,6 @@ Please feel free to add new pages or improve existing pages!
 * [Overview](overview)
 * [Give feedback](feedback)
 * [Support for DFN](give-support)
-* [Future Plans](Future-Plans)
 * [Features](Features)
 * [Roadmap](Road-map)
 * [Installation instructions](installation-instructions)
