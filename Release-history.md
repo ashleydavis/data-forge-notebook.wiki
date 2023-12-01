@@ -17,4 +17,6 @@ The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com
         - HTML - Rendering HTML.
         - Table - Rendering tabular data.
         - Text - Rendering text data.
+    - New and updated styling (since v1).
+    - New implementation for "npm install" that makes notebook setup much faster.
 
