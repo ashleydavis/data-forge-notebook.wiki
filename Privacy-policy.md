@@ -1,3 +1,5 @@
-Data-Forge Notebook v2 does not transmit or record any user data.
+Data-Forge Notebook v2 does not record any data.
+
+Data-Forge Notebook transmits "page views" to Mixpanel just so we know how many people are using it.
 
 

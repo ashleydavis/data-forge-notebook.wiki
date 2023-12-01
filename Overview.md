@@ -8,6 +8,23 @@ When are you coding in Data-Forge Notebook you are simply coding against Node.js
 
 Have feedback? [Please get in touch](feedback).
 
+## Where did DFN come from?
+
+Data-Forge Notebook was built by [Ashley Davis](https://www.codecapers.com.au/about) and was inspired by:
+
+- [Jupyter Notebook for Python](https://jupyter.org/)
+- [Kajero](https://github.com/JoelOtter/kajero) by Joel Auterson.
+
+DFN isn't possible without the mountain of open-source code it is built on, including, but not limited to:
+
+- Electron
+- ApexCharts
+- Leaflet
+- Kajero
+- React
+- Webpack
+- and many more...
+
 ## What are the core principles of DFN?
 
 - Notebook code runs on Node.js (in the future it will support browser-based JavaScript code as well)
@@ -48,7 +65,7 @@ The evaluation engine is designed to handle errors from your code and be resilli
 
 ### npm modules
 
-To install an npm module, simply require or import it into your code. DFN will automatically detect the modules you want and install them for you, generating a `package.json` file next to your notebook file. You can also pre-install npm modules using npm from the command line, just make sure you install them in the same directory as your notebook or in parent directory.
+To install an npm module, simply require or import it into your code. DFN will automatically detect the modules you want and install them for you. You can also pre-install npm modules using npm from the command line, just make sure you install them in the same directory as your notebook or in the parent directory.
 
 ### Working with the file system
 
