@@ -3,6 +3,7 @@ The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com
 ## v2.0.0
 
 - The first official release of Data-Forge Notebook v2, with the following features:
+    - Data-Forge Notebook is now fully open source!
     - Evaluation of JavaScript code on Node.js 20.10.0
     - Markdown cells
     - Multi-window application
@@ -10,7 +11,7 @@ The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com
         - Windows
         - MacOS
         - Linux
-    - Visualization plugins
+    - Plugin-based visualization systems with the following plugins:
         - Apex - Plotting charts with ApexCharts.
         - Data - Visualizing structure data and JSON.
         - Geo - Plotting maps with Leaflet.
