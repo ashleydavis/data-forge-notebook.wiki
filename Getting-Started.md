@@ -46,7 +46,7 @@ From the Welcome screen you can open various example notebooks. Start with the `
 
 ## And/or create your first notebook
 
-Open the File menu and choose `New JavaScript notebook` or click the new notebook button in the toolbar. Write some code, e.g `console.log("Hello world!");`
+Open the File menu and choose `New notebook` or click the new notebook button in the toolbar. Write some code, e.g `console.log("Hello world!");`
 
 ### Evaluate your notebook
 

@@ -8,9 +8,9 @@ In Data-Forge Notebook visualisation of output from your JavaScript code just wo
 
 Data-Forge Notebook comes with a ton of example notebooks that show you how do visualisation and work with data in JavaScript. Some of them may be good starting points for your own projects. 
 
-Data-Forge Notebook allows you to export your notebook to a bunch of formats: PNG, PDF, HTML and markdown. You can also export runnable code, either export your notebook as a single JavaScript file or a complete Node.js project. This means you can prototype code in Data-Forge Notebook and then export it to run in your production JavaScript application! (v1 only, may be implemented again for v2)
+Data-Forge Notebook allows you to export your notebook to runnable code, either export your notebook as a single JavaScript file or a complete Node.js project. This means you can prototype code in Data-Forge Notebook and then export it to run in your production JavaScript application! (v1 only, may be implemented again for v2)
 
-Data-Forge Notebook supports TypeScript and I plan to support other JavaScript-based languages in the future.  (v1 only, may be implemented again for v2)
+Data-Forge Notebook also supports TypeScript and it could support other JavaScript-based languages in the future.
 
 Data-Forge Notebook supports pluggable visualizations. Starting in v2 it is much easier to integrate any JavaScript visualization library into DFN.
 

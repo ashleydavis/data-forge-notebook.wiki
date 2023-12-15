@@ -29,7 +29,7 @@ DFN isn't possible without the mountain of open-source code it is built on, incl
 
 - Notebook code runs on Node.js (in the future it will support browser-based JavaScript code as well)
 - All code that works in DFN should also work just on Node.js (this is becoming more difficult to maintain as DFN supports more sophisticated visualizations).
-- Supports TypeScript out of the box (v1 only, may be implemented again for v2)
+- Supports TypeScript out of the box
 - Prototype code then export it and use it in production (v1 only, may be implemented again for v2)
 - Includes everything you need, just download it and start coding.
 
@@ -41,9 +41,9 @@ Coding in Data-Forge Notebook is very similar to coding in Node.js, except you h
 
 You can use all the normal Node.js facilities, using installed npm libraries, using your own reusable JavaScript code modules and accessing the file system to load and save data. 
 
-TypeScript is also  supported and can be enabled for entire notebook. In this case DFN automatically compiles your TypeScript code to JavaScript before evaluating it.  (v1 only, may be implemented again for v2)
+TypeScript is also supported and can be enabled for entire notebook. In this case DFN automatically compiles your TypeScript code to JavaScript before evaluating it.
 
-Think of your notebook as you would any single JavaScript file. DFN concatenates together your code cells before it evaluates your notebook. Variables that you define in cells can be accessed in other cells, they are global to the notebook.
+Think of your notebook as you would any single JavaScript of TypeScript file. DFN concatenates together your code cells before it evaluates your notebook. Variables that you define in cells can be accessed in other cells, they are global to the notebook.
 
 Data-Forge Notebook comes bundled with a suite of example notebooks that demonstrate a variety of data wrangling and visualization techniques. To explore the examples click *Open example notebook* from the *File* menu.
 

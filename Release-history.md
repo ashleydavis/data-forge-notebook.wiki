@@ -4,7 +4,7 @@ The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com
 
 - The first official release of Data-Forge Notebook v2, with the following features:
     - Data-Forge Notebook is now fully open source!
-    - Evaluation of JavaScript code on Node.js 20.10.0
+    - Evaluation of JavaScript and TypeScript code on Node.js 20.10.0
     - Markdown cells
     - Multi-window application
     - Cross-platform, available for:
