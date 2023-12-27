@@ -32,6 +32,7 @@ DFN isn't possible without the mountain of open-source code it is built on, incl
 - Supports TypeScript out of the box
 - Prototype code then export it and use it in production (v1 only, may be implemented again for v2)
 - Includes everything you need, just download it and start coding.
+- Notebook files are saved as markdown which makes it easier to read them as text files and easier to merge changes in version control.
 
 ## What does DFN include?
 

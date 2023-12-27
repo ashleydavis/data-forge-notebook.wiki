@@ -12,7 +12,6 @@ Reach out and tell me how you can help move DFN forward!
 
 **Note:** These feature will come quicker if other people help out.
 
-- TypeScript support.
 - Intellisense and support for loading typedefs.
 - Exporting notebooks to runnable Node.js code.
 
@@ -29,6 +28,7 @@ Reach out and tell me how you can help move DFN forward!
 
 **Note:** These feature will come quicker if other people help out.
 
+- AI integration (use ChatGPT from within DFN)
 - Dark mode.
 - Browser-based code cells that run the code in the iframe that is embedded in the cell output.
 - Pluggable cell types. Currently DFN suports markdown and code cells, but it would be nice to support other cell types such as data cells (like a spreadsheet).
