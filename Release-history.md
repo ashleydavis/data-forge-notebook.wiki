@@ -20,4 +20,5 @@ The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com
         - Text - Rendering text data.
     - New and updated styling (since v1).
     - New implementation for "npm install" that makes notebook setup much faster.
+    - Notebooks are now stored in markdown files for easy of reading (without DFN) and merging code changes.
 

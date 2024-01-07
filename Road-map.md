@@ -33,7 +33,6 @@ Reach out and tell me how you can help move DFN forward!
 - Browser-based code cells that run the code in the iframe that is embedded in the cell output.
 - Pluggable cell types. Currently DFN suports markdown and code cells, but it would be nice to support other cell types such as data cells (like a spreadsheet).
 - Pluggable data sources and outputs. Make DFN easily support access to various databases (e.g. MongoDB and PostGres) without coding.
-- A new mergable notebook format (JSON notebooks have made collaboration difficult)
 - Context sensitive help
 - Git integration
 - File system / project browser

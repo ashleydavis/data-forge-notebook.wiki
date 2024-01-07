@@ -20,3 +20,4 @@ Read about planned features in [the roadmap](Road-map).
 |Numerous example notebooks to help you get started|
 |Cell editing operations: split, merge, duplicate, etc|
 |Multiple notebooks can be open at once.|
+|Notebooks are stored in markdown files (with a .notebook extension).|
