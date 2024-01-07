@@ -10,7 +10,6 @@ Please feel free to add new pages or improve existing pages!
 * [Quick overview](quick-overview)
 * [Overview](overview)
 * [Give feedback](feedback)
-* [Support DFN](give-support)
 * [Support the developer](https://codecapers.com.au/about#support-my-work)
 * [Features](Features)
 * [Roadmap](Road-map)
