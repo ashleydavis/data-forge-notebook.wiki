@@ -12,4 +12,4 @@ Checkout [the roadmap](Road-map) to see what's coming!
 
 Please **tell** your friends and colleagues about Data-Forge Notebook!
 
-[Support DFN](give-support)
+[Support the developer](https://codecapers.com.au/about#support-my-work)
